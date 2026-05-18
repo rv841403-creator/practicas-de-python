@@ -1,0 +1,5 @@
+frase= input("ingrese una frase")
+mayuscula=frase.upper()
+minuscula=frase.lower ()
+print(f"mayuscula:{mayuscula}")
+print(F"minuscula:{minuscula}")
